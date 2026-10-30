@@ -16,4 +16,10 @@
 		<li IfModActive="EBSG.Framework">1.6/EBSGFull</li>
 		<li IfModActive="Ludeon.Rimworld.Ideology">1.6/Ideology</li>
 	</v1.6>
+	<v1.7>
+		<li>/</li>
+		<li>1.7</li>
+		<li IfModActive="EBSG.Framework">1.7/EBSGFull</li>
+		<li IfModActive="Ludeon.Rimworld.Ideology">1.7/Ideology</li>
+	</v1.7>
 </loadFolders>
