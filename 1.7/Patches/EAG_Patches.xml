@@ -33,6 +33,10 @@
         </match>
     </Operation>
 
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThoughtDef/nullifyingGenes[li/text()="ToxResist_Total"]</xpath>
+        <value><li MayRequireAnyOf="MoreBiotechStyleGenes.Mod,MoreAntitoxicGenes.Mod">EBSG_ArchiteToxImmunity</li></value>
+    </Operation>
 
     <Operation Class="PatchOperationConditional">
         <xpath>Defs/GeneDef[defName="EBSG_ResistantStomach"]</xpath>
